@@ -11,7 +11,7 @@ My PhD work focused on the evolution of phenotypic plasticity and the response o
 
 ### Variation in the strength of wing plasticity
 
-Some pea aphid lines display high plasticity (a large increase in the proportion of winged offspring) when exposed to crowding, accompanied by a strong transcriptional response, while others display low plasticity (little to no change in the proportion of winged offspring) and little to no transcriptional response ([see our 2021 paper](https://doi.org/10.1111/evo.14174)).
+Some pea aphid lines display high plasticity (a large increase in the proportion of winged offspring) when exposed to crowding, accompanied by a strong transcriptional response, while others display low plasticity (little to no change in the proportion of winged offspring) and little to no transcriptional response ([see Parker *et al* 2021](https://doi.org/10.1111/evo.14174)).
 
 My 2025 paper ([Driscoll *et al* 2025](https://doi.org/10.1093/jhered/esaf006)) demonstrated that variation in the strength of plasticity is heritable and appears to have a multigenic basis. I employed a laboratory cross between a high plasticity line and a low plasticity line and pinpointed one of the contributing loci.
 
