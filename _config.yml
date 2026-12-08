@@ -1,16 +1,16 @@
 
 # Site wide configuration
 
-title: Rose Driscoll
+title: Rose MH Driscoll
 locale: en_US
 logo: # logo.png # filename of a logo image that has been placed into your images directory
 
 # Enter the following platform usernames if you would like for them to appear on your site.
 owner:
-  name: Rose Driscoll
+  name: Rose MH Driscoll
   avatar: 2017-headshot-web-6086-square.jpg
   bio: #
-  email: rdrisco2@ur.rochester.edu
+  email: rose.mh.driscoll@gmail.com
   twitter: #twitter username (no '@')
   linkedin: #linkedin
   github: rose-driscoll
