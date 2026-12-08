@@ -3,7 +3,7 @@ layout: page
 title: Publications
 ---
 
-**Rose MH Driscoll** and Jennifer A Brisson. 2026. “Long-Term Effects of the Early Life Environment on Alternative Splicing”. Evolution & Development, 28:4. [https://doi.org/10.1111/ede.70076](https://doi.org/10.1111/ede.70076); [biorxiv](https://www.biorxiv.org/content/10.64898/2025.11.29.690908v3)
+**Rose MH Driscoll** and Jennifer A Brisson. 2026. “Long-Term Effects of the Early Life Environment on Alternative Splicing.” Evolution & Development, 28:4. [https://doi.org/10.1111/ede.70076](https://doi.org/10.1111/ede.70076); [biorxiv](https://www.biorxiv.org/content/10.64898/2025.11.29.690908v3)
 
 **Rose MH Driscoll**, Xiaomi Liu, Julia McDonough, James Schmidt, and Jennifer A Brisson. 2025. “Pea aphid wing plasticity variation has a multigenic basis.” Journal of Heredity, 116:3. [https://doi.org/10.1093/jhered/esaf006](https://doi.org/10.1093/jhered/esaf006); [pdf](/pdf/Driscoll-2025-accepted-ms.pdf)
 
