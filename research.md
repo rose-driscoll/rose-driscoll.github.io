@@ -15,7 +15,7 @@ Some pea aphid lines display high plasticity (a large increase in the proportion
 
 My 2025 paper ([Driscoll *et al* 2025](https://doi.org/10.1093/jhered/esaf006)) demonstrated that variation in the strength of plasticity is heritable and appears to have a multigenic basis. I employed a laboratory cross between a high plasticity line and a low plasticity line and pinpointed one of the contributing loci.
 
-In a second paper ([Gregory *et al* 2025](https://doi.org/10.1111/mec.17660)), we examined both the laboratory cross mentioned previously, and an association mapping population. We detected a candidate plasticity variation locus as well as effects of an aphid endosymbiont on the strength of plasticity. We also tested the rumored association between the strength of plasticity and body color and demonstrated that actually, these factors are not related.
+In a second paper ([Gregory *et al* 2025](https://doi.org/10.1111/mec.17660)), we examined an association mapping population and detected a candidate plasticity variation locus as well as effects of an aphid endosymbiont on the strength of plasticity. We also leveraged the association mapping population alongside the above-mentioned laboratory cross to test a rumored association between the strength of plasticity and body color, and demonstrated that these factors are actually unrelated.
 
 ### Transcriptomic variation in plastically-produced phenotypes
 
